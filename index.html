@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karmala Coffee </title>
+    <meta name="description" content="Karmala Coffee - Ultra premium luxury coffee experience. Crafted with passion, delivered with elegance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="gold-ring"></div>
+            <h1 class="loader-logo">karmala</h1>
+        </div>
+    </div>
+
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-follower"></div>
+
+    <nav id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">karmala<span>coffee</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-counter">0</span>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg" data-parallax="0.5"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="reveal-text">karmala coffee</h1>
+            <p class="tagline reveal-text delay-1">antigrity</p>
+            <div class="hero-btns reveal-text delay-2">
+                <a href="#shop" class="btn btn-primary magnetic">Shop Now</a>
+                <a href="#menu" class="btn btn-secondary magnetic">Order Drink</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="about section-padding">
+            <div class="container grid-active">
+                <div class="about-img reveal">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop" alt="Luxury Coffee Craftsmanship">
+                    </div>
+                </div>
+                <div class="about-text reveal delay-1">
+                    <span class="subtitle">Our Story</span>
+                    <h2>Craftsmanship & Passion</h2>
+                    <p>At Karmala Coffee, we believe that coffee is more than just a drink—it's an art form. Our beans are sourced from the most prestigious estates in the world, roasted with surgical precision, and served with unconditional elegance.</p>
+                    <p>Every cup tells a story of dedication, from the high-altitude soil to the final golden crema. We call it "antigrity"—the defiance of ordinary standards.</p>
+                    <a href="#" class="btn btn-outline">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop" class="shop section-padding">
+            <div class="container section-header text-center reveal">
+                <span class="subtitle">Premium Selection</span>
+                <h2>Our Signature Products</h2>
+            </div>
+            <div class="container product-grid" id="product-container">
+            </div>
+        </section>
+
+        <section id="menu" class="menu section-padding">
+            <div class="container section-header reveal">
+                <span class="subtitle">The Art of Brew</span>
+                <h2>Elegant Menu</h2>
+            </div>
+            <div class="container menu-wrapper reveal delay-1">
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-target="hot">Hot Drinks</button>
+                    <button class="menu-tab" data-target="iced">Iced Drinks</button>
+                    <button class="menu-tab" data-target="signature">Signature</button>
+                </div>
+                <div class="menu-grid" id="menu-grid">
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials section-padding">
+            <div class="container section-header text-center reveal">
+                <span class="subtitle">Kind Words</span>
+                <h2>Client Testimonials</h2>
+            </div>
+            <div class="container testimonial-grid">
+                <div class="testimonial-card reveal">
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The finest coffee experience I've had outside of Milan. Absolute perfection in every drop."</p>
+                    <div class="client">
+                        <span class="name">Julian Voss</span>
+                        <span class="role">Fashion Designer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal delay-1">
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Karmala represents the pinnacle of specialty coffee. Their attention to detail is unparalleled."</p>
+                    <div class="client">
+                        <span class="name">Elena Rossi</span>
+                        <span class="role">Sommelier</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal delay-2">
+                    <div class="rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The atmosphere and the roast are perfectly balanced. A truly luxury experience."</p>
+                    <div class="client">
+                        <span class="name">Marcus Thorne</span>
+                        <span class="role">Architect</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#" class="logo">karmala-<span>coffee</span></a>
+                <p>Redefining luxury coffee for the modern connoisseur.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> excellence@karmala.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 15 Luxury Pl, Cairo, EG</li>
+                    <li><i class="fas fa-phone"></i> +20 123 456 7890</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 karmala-coffee. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">
+                <span>Total:</span>
+                <span id="cart-total">0 EGP</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Checkout Now</button>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
